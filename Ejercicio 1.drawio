@@ -1,0 +1,54 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.3">
+  <diagram name="Página-1" id="5B5AZ-6aKNeKGMRC_-b9">
+    <mxGraphModel dx="1426" dy="785" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Nz2jo-M8zyzSrhi3J37M-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Nz2jo-M8zyzSrhi3J37M-1" target="Nz2jo-M8zyzSrhi3J37M-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Nz2jo-M8zyzSrhi3J37M-1" value="Inicio" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="320" y="150" width="110" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Nz2jo-M8zyzSrhi3J37M-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" target="Nz2jo-M8zyzSrhi3J37M-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="375" y="300" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Nz2jo-M8zyzSrhi3J37M-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Nz2jo-M8zyzSrhi3J37M-6" target="Nz2jo-M8zyzSrhi3J37M-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Nz2jo-M8zyzSrhi3J37M-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Nz2jo-M8zyzSrhi3J37M-6" target="Nz2jo-M8zyzSrhi3J37M-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Nz2jo-M8zyzSrhi3J37M-6" value="Pongo el número 5 y verifico" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="302.5" y="450" width="145" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="Nz2jo-M8zyzSrhi3J37M-12" value="Coloco un número entre 0 y 10 y verifico" style="whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="315" y="290" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Nz2jo-M8zyzSrhi3J37M-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Nz2jo-M8zyzSrhi3J37M-14" target="Nz2jo-M8zyzSrhi3J37M-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Nz2jo-M8zyzSrhi3J37M-14" value="Si está entre 0 y 10" style="whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="205" y="650" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Nz2jo-M8zyzSrhi3J37M-23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Nz2jo-M8zyzSrhi3J37M-16" target="Nz2jo-M8zyzSrhi3J37M-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Nz2jo-M8zyzSrhi3J37M-16" value="No está entre 0 y 10" style="whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="430" y="650" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Nz2jo-M8zyzSrhi3J37M-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Nz2jo-M8zyzSrhi3J37M-18" target="Nz2jo-M8zyzSrhi3J37M-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Nz2jo-M8zyzSrhi3J37M-18" value="Hago verificación y saco los resultados" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="190" y="750" width="150" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Nz2jo-M8zyzSrhi3J37M-20" value="Fin" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="330" y="970" width="100" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
